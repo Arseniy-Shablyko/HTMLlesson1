@@ -1,0 +1,50 @@
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.header{
+    background-color: #e1ede6;
+    padding: 31px;
+}
+
+.header-conteiner{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1650px;
+    margin: 0 auto;
+}
+
+.header-navigation{
+    display: flex;
+    align-items: center;
+}
+
+.header-list-nav{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.nav-list-item{
+    margin-right: 50px;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: black;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.hero-link{
+    text-decoration: none;
+    color: #598d66;
+}
